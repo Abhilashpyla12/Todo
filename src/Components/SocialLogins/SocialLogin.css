@@ -1,0 +1,11 @@
+.Social-login {
+  margin-top: 33px;
+  display: flex;
+  flex-direction: column;
+  gap: 21px;
+}
+
+/* .Social-login {
+  margin-left: 42px;
+  margin-right: 36px;
+} */
