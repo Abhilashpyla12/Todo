@@ -1,1 +1,1 @@
-// Hii this is Registeration page
+// Hii this is Registration page
